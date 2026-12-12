@@ -16,6 +16,7 @@ I built this simple C program to solve a common problem we face in college-keepi
   -You need to attend 12 more classes continuously to reach 75%;
 
    **When attendance is safe:**
+  
    Total classes held: 20
    Total classes attended: 19
 
