@@ -8,8 +8,8 @@ I built this simple C program to solve a common problem we face in college-keepi
   ## Example Output
   **When attendance is low:**
 
-  Total classes held: 20
-  Enter classes attended: 12
+  - Total classes held: 20
+  - Enter classes attended: 12
 
   - Your current attendance is:60.00%
   - Status: Shortage! Your attendance is below 75%.
@@ -17,8 +17,8 @@ I built this simple C program to solve a common problem we face in college-keepi
 
    **When attendance is safe:**
   
-   Total classes held: 20
-   Total classes attended: 19
+   - Total classes held: 20
+   - Total classes attended: 19
 
     - Your current attendance is: 95.00%
     - Status: Safe! Your attendance is above 75%.
