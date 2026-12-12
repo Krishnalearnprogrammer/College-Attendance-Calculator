@@ -6,7 +6,7 @@ I built this simple C program to solve a common problem we face in college-keepi
 - If your attendance is 75% or above, it tells you how many classes you can safely bunk.
 - Checks for wrong inputs (for example, if attended classes are entered more than total classes).
   ## Example Output
-  When attendance is low:
+  **When attendance is low:**
   '''text
   Total classes held: 20
   Enter classes attended: 12
@@ -15,7 +15,7 @@ I built this simple C program to solve a common problem we face in college-keepi
   -Status: Shortage! Your attendance is below 75%.
   -You need to attend 12 more classes continuously to reach 75%;
 
-   When attendance is safe:
+   **When attendance is safe:**
    Total classes held: 20
    Total classes attended: 19
 
