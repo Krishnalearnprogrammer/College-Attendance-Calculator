@@ -7,7 +7,7 @@ I built this simple C program to solve a common problem we face in college-keepi
 - Checks for wrong inputs (for example, if attended classes are entered more than total classes).
   ## Example Output
   **When attendance is low:**
-  '''text
+
   Total classes held: 20
   Enter classes attended: 12
 
