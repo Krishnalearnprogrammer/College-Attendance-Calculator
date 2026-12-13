@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
     float total,attend,per;
-    int extra=0,bunk=0;
+    int extra=0,miss=0;
     printf(" College Attendance Calculator \n\n");
     printf("Total Classes are held:");
     scanf("%f",&total);
@@ -29,10 +29,10 @@ int main(){
             total++;
             per=(attend/total)*100;
             if(per>=75){
-                bunk++;
+                miss++;
             }
         }
-        printf("You can safely bunk the next %d classes.\n",bunk);
+        printf("You can safely miss the next %d classes.\n",miss);
     }
     return 0;
 }
