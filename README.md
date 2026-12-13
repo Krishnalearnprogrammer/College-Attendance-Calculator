@@ -3,7 +3,7 @@ I built this simple C program to solve a common problem we face in college-keepi
 ## What it does
 - Calculates your current attendance percentage.
 - If your attendance is below 75%, it calculates how many continuous classes you need to attend to reach 75%.
-- If your attendance is 75% or above, it tells you how many classes you can safely bunk.
+- If your attendance is 75% or above, it tells you how many classes you can safely miss.
 - Checks for wrong inputs (for example, if attended classes are entered more than total classes).
   ## Example Output
   **When attendance is low:**
@@ -22,7 +22,7 @@ I built this simple C program to solve a common problem we face in college-keepi
 
     - Your current attendance is: 95.00%
     - Status: Safe! Your attendance is above 75%.
-    - You can safely bunk the next 5 classes.
+    - You can safely miss the next 5 classes.
   ## What I learned while making this-
   - Using if-else conditions for different attendance cases.
   - Using while loops to calculate future classes automatically.
